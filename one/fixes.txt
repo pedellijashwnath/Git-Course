@@ -1,3 +1,4 @@
 this the content that is changed to fix bugs
 
 this is another line in fixes where bugs are being fixed in main branch 
+here another bug is fixed in the bug-fix branch

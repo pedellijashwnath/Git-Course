@@ -1,1 +1,3 @@
 this the content that is changed to fix bugs
+
+here another bug is fixed in the bug-fix branch
